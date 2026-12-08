@@ -1,0 +1,1 @@
+# magcubic-hdmi-sync

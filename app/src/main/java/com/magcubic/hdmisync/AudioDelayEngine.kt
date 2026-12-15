@@ -20,7 +20,7 @@ class AudioDelayEngine(private val context: Context) {
         private const val CHANNELS = 2
         private const val BYTES_PER_SAMPLE = 2 // PCM 16-bit
         private const val BYTES_PER_MS = (SAMPLE_RATE * CHANNELS * BYTES_PER_SAMPLE) / 1000 // 192 B/ms
-        private const val MAX_DELAY_MS = 1200
+        private const val MAX_DELAY_MS = 2200
         private const val RING_BUFFER_SIZE = MAX_DELAY_MS * BYTES_PER_MS
     }
 

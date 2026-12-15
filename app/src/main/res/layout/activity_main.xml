@@ -47,7 +47,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
             android:focusable="true"
-            android:max="1000"
+            android:max="2000"
             android:progress="0" />
 
         <LinearLayout

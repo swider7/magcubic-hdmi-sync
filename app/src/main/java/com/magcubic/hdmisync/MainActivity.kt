@@ -191,7 +191,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun updateDelay(ms: Int) {
-        val clamped = ms.coerceIn(0, 1000)
+        val clamped = ms.coerceIn(0, 2000)
         audioDelayEngine.setDelayMs(clamped)
         txtDelayValue.text = "Opóźnienie dźwięku: +$clamped ms"
         if (seekDelay.progress != clamped) seekDelay.progress = clamped
